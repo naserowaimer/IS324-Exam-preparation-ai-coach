@@ -1,0 +1,5 @@
+{
+  "name": "IS324 Exam Prep AI",
+  "description": "An AI-powered final exam preparation tool for the Modern Application Development course. It generates personalized questions covering Lectures 1-6 and 9-13, provides instant AI feedback with slide references, and tracks progress.",
+  "requestFramePermissions": []
+}
